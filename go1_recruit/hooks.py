@@ -19,7 +19,7 @@ website_route_rules=[
 	{"from_route":"/business-payment","to_route":"business_payment_request"},
 	{"from_route":"/payment-completed","to_route":"registrationpay"},
 ]
-boot_session = "go1_recruit.go1_recruit.api.boot_session"
+# boot_session = "go1_recruit.go1_recruit.api.boot_session"
 # update_website_context = "go1_recruit.go1_recruit.api.update_website_context"
 
 # Includes in <head>
